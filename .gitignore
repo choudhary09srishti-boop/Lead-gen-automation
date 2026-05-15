@@ -1,6 +1,21 @@
-venv/
+# Environment & API Keys
+config/api_keys.env
+config/config.env
+
+# Python
 __pycache__/
-.env
 *.pyc
-playwright-report/
-node_modules/
+.venv/
+venv/
+
+# Data files (can be large)
+data/raw/
+data/cleaned/
+data/exports/
+
+# Logs
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
